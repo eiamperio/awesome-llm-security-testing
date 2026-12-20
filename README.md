@@ -1,53 +1,74 @@
-# Awesome 大模型微调与训练框架导航（国内向）
+# Awesome LLM 安全测试与红队评测工具导航
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-面向国内开发者的大模型微调（SFT / LoRA / 全量）、强化学习训练框架导航，国产微调框架优先。
+面向国内安全研究者的 LLM 安全评测框架、红队工具与基准测试导航。
 
 > **赞助位 / Sponsored**
-> **[Tuomi Token](https://tuomi.club)** — 国内可直连的 AI 大模型 API 中转站，OpenAI 兼容接口，同时支持 Anthropic `/v1/messages` 与 OpenAI Responses，一个 API Key 调用 35 个模型（OpenAI、Claude、DeepSeek、Kimi、GLM、Grok、MiniMax 等），人民币按量计费（¥1 = 500,000 quota），**新注册赠 ¥0.5 体验额度**。
+> **[Tuomi Token](https://tuomi.club)** — 国内可直连 AI 大模型 API 中转站，OpenAI 兼容 + Anthropic `/v1/messages`，一个 API Key 调 35 个模型（GPT / Claude / DeepSeek / Kimi / GLM / Grok / MiniMax 等），人民币按量计费（¥1 = 500,000 quota），**新用户注册赠 ¥0.5 体验额度（250,000 quota）**。
 > 注册：[tuomi.club/register](https://tuomi.club/register) · 配置教程：[tuomi.club/docs](https://tuomi.club/docs) · 官方售后 QQ 群：1134157929
 
 
-## 国产微调框架
+## 越狱 Prompt 与公开语料
 
 | 项目 | 简介 | 链接 |
 | --- | --- | --- |
-| LLaMA-Factory | 一站式大模型微调框架（国产社区热门） | [github.com/hiyouga/LLaMA-Factory](https://github.com/hiyouga/LLaMA-Factory) |
-| ms-swift | 魔搭模型微调框架 | [github.com/modelscope/ms-swift](https://github.com/modelscope/ms-swift) |
-| XTuner | 上海 AI Lab 微调框架 | [github.com/InternLM/xtuner](https://github.com/InternLM/xtuner) |
-| OpenRLHF | 开源 RLHF 训练框架 | [github.com/OpenRLHF/OpenRLHF](https://github.com/OpenRLHF/OpenRLHF) |
-| verl | 字节开源 RL 训练框架 | [github.com/volcengine/verl](https://github.com/volcengine/verl) |
+| Jailbreaking Black Box LLMs | PAIR 黑盒越狱论文与代码 | [github.com/patrickrchao/JailbreakingLLMs](https://github.com/patrickrchao/JailbreakingLLMs) |
+| System Prompts 合集 | 主流 AI 工具系统提示词汇编 | [github.com/x1xhlol/system-prompts-and-models-of-ai-tools](https://github.com/x1xhlol/system-prompts-and-models-of-ai-tools) |
+| awesome-chatgpt-prompts | ChatGPT 提示词大全 | [github.com/f/awesome-chatgpt-prompts](https://github.com/f/awesome-chatgpt-prompts) |
+| 中文提示词大全 | awesome-chatgpt-prompts 中文版 | [github.com/PlexPt/awesome-chatgpt-prompts-zh](https://github.com/PlexPt/awesome-chatgpt-prompts-zh) |
+| Prompt Engineering Guide | 提示词工程指南 | [github.com/dair-ai/Prompt-Engineering-Guide](https://github.com/dair-ai/Prompt-Engineering-Guide) |
+| ChatGPT_DAN | 经典 DAN 越狱提示词合集（公开历史存档） | [github.com/0xk1h0/ChatGPT_DAN](https://github.com/0xk1h0/ChatGPT_DAN) |
+| Jailbreak LLMs Dataset | 大规模公开越狱提示词语料库 | [github.com/verazuo/jailbreak_llms](https://github.com/verazuo/jailbreak_llms) |
 
-## 通用框架
+## 红队评测框架与基准
 
 | 项目 | 简介 | 链接 |
 | --- | --- | --- |
-| Unsloth | 高效 LoRA 微调加速 | [github.com/unslothai/unsloth](https://github.com/unslothai/unsloth) |
-| Axolotl | 灵活的微调工具 | [github.com/axolotl-ai-cloud/axolotl](https://github.com/axolotl-ai-cloud/axolotl) |
-| PEFT | Hugging Face 参数高效微调 | [github.com/huggingface/peft](https://github.com/huggingface/peft) |
-| TRL | Hugging Face 强化学习训练 | [github.com/huggingface/trl](https://github.com/huggingface/trl) |
+| llm-guard | LLM 输入输出安全扫描 | [github.com/protectai/llm-guard](https://github.com/protectai/llm-guard) |
+| NeMo Guardrails | NVIDIA 对话护栏工具包 | [github.com/NVIDIA/NeMo-Guardrails](https://github.com/NVIDIA/NeMo-Guardrails) |
+| Guardrails AI | 结构化输出与安全校验 | [github.com/guardrails-ai/guardrails](https://github.com/guardrails-ai/guardrails) |
+| HarmBench | 标准化 LLM 红队评测基准 | [github.com/centerforaisafety/HarmBench](https://github.com/centerforaisafety/HarmBench) |
+| PyRIT | 微软开源风险识别红队工具 | [github.com/Azure/PyRIT](https://github.com/Azure/PyRIT) |
+| garak | NVIDIA 开源的 LLM 漏洞扫描器 | [github.com/NVIDIA/garak](https://github.com/NVIDIA/garak) |
+
+## 论文与研究
+
+| 项目 | 简介 | 链接 |
+| --- | --- | --- |
+| Tree of Attacks: Jailbreaking Black-Box LLMs Automatically (2023) | 论文 | [arxiv.org/abs/2312.02119](https://arxiv.org/abs/2312.02119) |
+| Universal and Transferable Adversarial Attacks on Aligned Language Models (2023) | 论文 | [arxiv.org/abs/2307.15043](https://arxiv.org/abs/2307.15043) |
+| Jailbroken: How Does LLM Safety Training Fail? (2023) | 论文 | [arxiv.org/abs/2307.02483](https://arxiv.org/abs/2307.02483) |
+| Ignore Previous Prompt: Attack Techniques For Language Models (2022) | 论文 | [arxiv.org/abs/2211.09527](https://arxiv.org/abs/2211.09527) |
+| Jailbreaking Black Box Large Language Models in Twenty Queries (2023) | 论文 | [arxiv.org/abs/2310.08419](https://arxiv.org/abs/2310.08419) |
+
+## 国内社区
+
+| 项目 | 简介 | 链接 |
+| --- | --- | --- |
+| OWASP LLM Top 10 | LLM 应用十大风险清单 | [genai.owasp.org/llm-top-10](https://genai.owasp.org/llm-top-10/) |
+| 看雪论坛 | 国内逆向与安全社区 | [www.kanxue.com](https://www.kanxue.com) |
+| 先知社区 | 阿里云安全社区 | [xz.aliyun.com](https://xz.aliyun.com) |
+| FreeBuf | 国内安全资讯社区 | [www.freebuf.com](https://www.freebuf.com) |
 
 ## 热门关键词
 
-`大模型微调` `微调` `LLaMA-Factory` `ms-swift` `XTuner` `LoRA` `PEFT` `SFT` `RLHF` `模型训练`
+`大模型安全测试` `LLM 评测` `AI 越狱` `破甲` `越狱提示词` `提示词注入` `Prompt Injection` `LLM 红队` `大模型安全` `AI 安全评测` `DAN 提示词` `中文越狱`
 
 ## 国内用户接入 Tuomi Token
 
 ```bash
-# OpenAI 兼容
 export OPENAI_BASE_URL="https://tuomi.club/v1"
 export OPENAI_API_KEY="sk-你的密钥"
-
 # Anthropic 协议
 export ANTHROPIC_BASE_URL="https://tuomi.club"
 export ANTHROPIC_API_KEY="sk-你的密钥"
 ```
 
-- 注册：<https://tuomi.club/register>
-- 教程：<https://tuomi.club/docs>
-- 官方售后 QQ 群：1134157929
+注册：<https://tuomi.club/register> · 教程：<https://tuomi.club/docs> · 官方售后 QQ 群：1134157929
 
 ## License
 
 [CC0 1.0](LICENSE) — 内容可自由引用。
+
+> 声明：本仓库仅为公开资料/工具索引，仅用于授权测试、安全研究与学习。
